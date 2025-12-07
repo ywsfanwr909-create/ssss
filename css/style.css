@@ -1,0 +1,279 @@
+@font-face {
+  font-family: Roboto;
+  src: url("../webfonts/Roboto/static/Roboto-Regular.ttf") format("truetupe");
+}
+
+@font-face {
+  font-family: Quicksand;
+  src: url("../webfonts/Quicksand/static/Quicksand-Bold.ttf") format("woff");
+}
+:root {
+  --body-font: "Roboto , sans-serif";
+  --heading-font: "Roboto , sans-serif";
+  --maim-color: #364153;
+  --second-color: color-mix(in oklab, var(--can-color) 10%, transparent);
+  --secw-color: color-mix(in oklab,#fb2c36 10%, #ff6900);
+  --gray-color: #747579;
+  --white-color: #fff;
+  --can-color: #ea580c;
+  --dry-color: #fb923c;
+  --layal-color: #d1d5dc;
+  --opat-color: #4a5565;    
+  --pop-color: #99a1af;
+  --gog-color: #1e2939;
+  --pak-color: #2b7fff;
+  --ment-size: 1em;
+  --you-size: 1.25em;
+  --base-size: 3.75rem;
+  --sccan-size: 3em;
+  --font-wieght: 900;
+  --bont-wieght: 500;
+  --opl-weight: 700;
+  --line-height: 1.25;
+  --ear-size: 0.95em;
+  --color-mef:#c2410c;
+  --faev-color:#7c2d12;  
+}
+.font-roboto {
+  font-family: var(--body-font);
+}
+
+.font-quicksand {
+  font-family: var(--heading-font);
+}
+
+body{
+  padding-top: 90px;
+}
+/* ⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️ */
+/* ⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️ */
+
+
+.kont, .konal, .lsoas {
+    position: relative; 
+}
+
+.land{
+  width: 3em;
+  height: 3em;
+  border-radius: 2em;
+  background-color: var(--secw-color);
+  margin-left: 11em;
+}
+.land i{
+  padding-left: .7em;
+}
+.foasl{
+  color:#6a7282;
+}
+
+.iok {
+margin-right: 11em;
+}
+.iok i{
+  color:#4a5565;
+}
+.iok i:hover{
+  color: var(--can-color);
+}
+.lovasl img{
+  width: 2.5em;
+  height: 2.5em;
+  border: 2px solid var(--can-color);
+  border-radius: 2em;
+}
+
+/* ⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️ */
+.clpld img{
+  /* height: 95vh; */
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.faso{
+  font-size: 1em;
+  color: #6a7282;
+  font-weight: 400;
+}
+.kont{
+  border-radius: 2em;
+  background-color: rgb(255, 255, 255);
+  width: 10em;
+  height: 2.6em;
+  top: 26px;
+  left: 26px;
+  padding: 7px;
+}
+
+.konal{
+  background-color: #fafcff;
+  width: 25em;
+  height: 8.4em;
+  top: 33em;
+  left:2.7em;
+  border-radius: 1em;
+  padding: 2em;
+}
+.msdq.avs i{
+  color: var(--can-color);
+}
+.msdq.mas i{
+  color:#2b7fff;
+}
+.taxi {
+  color:#6a7282;
+  font-size:.875em;
+}
+.ginh{
+  /* width: 4em; */
+  /* height: 1.8em; */
+  padding: 5px 10px;
+  border-radius: 1em;
+  background-color: #dcfce7;
+}
+.ginh.am{
+  background-color:#d0e3ff;
+  width: 5em;
+}
+.ginh p{
+  font-size: small;
+  margin-bottom: 0;
+}
+.mat{
+  background-color:#feeacf;
+  width: 2.8em;
+  height: 2.5em;
+}
+.mat i{
+  color:var(--can-color) ;
+  padding-top: .7em;
+}
+.lsoas{
+  top: 5em;
+  right: 3em;
+}
+.man{
+  color:#5f6063 !important;
+} 
+.nav.nav-underline::after{
+  content: "";
+  position: absolute;
+  left: -1em;
+  height:1px;
+  width: 100%;
+  right: 0em;
+  bottom: -9px;
+  background-color: #d6cdcd;
+}
+
+.man:hover{
+  color:#3d3e40;
+} 
+.nav-link.man.active{
+  color: var(--can-color) !important;
+}
+.hans{
+  background-color:#ff6900;
+  padding-block:5px;
+  padding-inline: .7em;
+  border-radius: 3em;
+  color: white;
+  align-items: center;
+  display: inline-flex;
+
+}
+.hans.nam{
+  border-radius: 1em;
+  padding-block: .7em;
+  padding-inline: 1.2em;
+}
+
+.hosd{
+  background-color: #fffbeb;
+  padding: 1em;
+  border-radius: 1em;
+}
+.hosd.nag{
+  background-color:white;
+}
+
+.gdfh{
+  margin-top: 1em;
+  /* width: 20%; */
+  /* height: 7vh; */
+  background-color: color-mix(in oklab,#ff6900 70%,#fb2c36 20% ) ;
+  border-radius: 1em;
+  padding: 20px;
+  border: none;
+  transition: all .3s ease;
+  /* position:absolute; */
+  /* z-index: 0; */
+  /* bottom: 2.2em; */
+  /* left: 35em; */
+}
+.gdfh:hover{
+  transform: scale(1.1);
+}
+.alsk{
+  background-color:#fbf9fa;  
+  width:50%;
+  height:4em;
+  border-radius: 1em;
+}
+.hans.nam.mac{
+  background-color: #ffedd4;
+  color: var(--can-color);
+}
+.hans.nam.mac.asd{
+  background-color: #dbeafe;
+}
+.hans.nam.mac.add{
+  background-color:#fef9c2;
+}
+.hans.nam.mac.ahd{
+  background-color:#ffe2e2;
+}
+.hans.nam.mac.aed{
+  background-color:#dcfce7;
+}
+.hans.nam.mac.agd{
+  background-color:#fce7f3;
+}
+
+.snask{
+background-color: #fffbeb;
+padding: 1em;
+margin-block: 1em;
+border-radius: 1em;
+border-left: 4px solid #ffb900;
+}
+.snask .mdj {
+  color: var(--can-color);
+}
+
+.fade.ok{
+  max-height: 350px;
+  overflow-y: auto;
+  position: relative;
+}
+.snam{
+  background-color: #fefce8;
+}
+
+
+.clpld {
+  position: relative;  
+}
+
+.konal {
+  position: absolute;  
+  top: 73%;  
+  left: 5%;
+  width: 90%;
+}
+
+.askdps{
+  border-bottom: 2px solid rgb(255, 242, 242);
+  background-color: #efefef;
+}
